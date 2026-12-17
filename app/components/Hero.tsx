@@ -25,7 +25,7 @@ function Hero() {
               ? "(JavaScript Full-Stack Developer)"
               : "(Desarrollador Full-Stack de JavaScript)"}
           </p>
-          <p className="text-balance">
+          <p className="text-balance sm:text-base">
             {locale === "en"
               ? "I’m a frontend-focused full-stack developer who builds web applications with React and Next.js. Alongside frontend development, I have hands-on experience building backend functionality with Express and Next.js Server Actions, as well as working with relational and non-relational databases."
               : "Soy un desarrollador full-stack enfocado en frontend y creo aplicaciones web con React y Next.js. Además del desarrollo frontend, tengo experiencia práctica creando funcionalidades backend con Express y Server Actions de Next.js, y trabajando con bases de datos relacionales y no relacionales."}
